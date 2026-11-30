@@ -4,4 +4,4 @@ maven = "3.9.16"
 # Local Kubernetes (docs/local-kubernetes.md)
 k3d = "5.9.0"
 helm = "4.3.2"
-kubectl = "1.36.6"
+kubectl = "1.37.3"
